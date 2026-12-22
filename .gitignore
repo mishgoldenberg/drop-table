@@ -1,0 +1,9 @@
+frames/
+__pycache__/
+*.npz
+*.blend
+*.blend1
+full/fr/
+full/op/
+full/ou/
+full/wr/
